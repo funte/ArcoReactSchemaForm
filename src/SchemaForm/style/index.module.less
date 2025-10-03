@@ -1,0 +1,69 @@
+.empty {
+  display: flex !important;
+  justify-content: center !important;
+  width: 100% !important;
+
+  .icon {
+    width: 48px !important;
+    height: 48px !important;
+    color: var(--color-text-4) !important;
+  }
+}
+
+.form-label {
+  :global(.arco-space-item) {
+    margin-right: 0 !important;
+  }
+}
+
+.form-item {
+  :global(.arco-space-item) {
+    margin-right: 0 !important;
+
+    &:first-child {
+      margin-right: 4px !important;
+    }
+  }
+}
+
+.form-label-btn {
+  width: 18px !important;
+  height: 18px !important;
+  // 垂直居中.
+  vertical-align: middle !important;
+
+  .icon {
+    // 垂直居中.
+    vertical-align: 0 !important;
+  }
+
+  .reset-icon {
+    // 垂直居中.
+    vertical-align: 0 !important;
+    transform: scaleX(-1) !important;
+  }
+}
+
+.form-item-btn {
+  width: 18px !important;
+  height: 18px !important;
+  // 和 Form.Item 元素保持水平.
+  margin-bottom: 20px !important;
+
+  .icon {
+    // 垂直居中.
+    vertical-align: 0 !important;
+  }
+
+  .reset-icon {
+    // 垂直居中.
+    vertical-align: 0 !important;
+    transform: scaleX(-1) !important;
+  }
+}
+
+.form-item-tip-icon {
+  color: var(--color-text-4) !important;
+  // 垂直居中.
+  vertical-align: middle !important;
+}
